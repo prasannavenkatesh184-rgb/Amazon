@@ -1,0 +1,10 @@
+describe('mobile',()=>{
+  it('mobile',()=>{
+      cy.visit('https://www.amazon.com/');
+      cy.get('input#twotabsearchtextbox').type('phone');
+      cy.get('input#nav-search-submit-button').click()
+      cy.get('#brandsRefinements li a[aria-label*="Samsung"] i').click()
+      cy.get('20000')
+      cy.get('data-component-type="s-search-results"][role="listitem"][cel_widget_id*=MAIN-SEARCH_RESULTS"]h2 span')
+      })
+  })
